@@ -46,6 +46,11 @@
 - VPN services (research current options before traveling)
 - International roaming data as alternative
 
+## Free Planning Tools
+
+- [240-Hour Visa-Free Transit Checker](https://chinatrippackages.com/tools/visa-free-240h-checker/) - Check 240-hour visa-free transit eligibility by passport, route and travel times. Free, no signup.
+- [China Bullet Train Network Planner](https://chinatrippackages.com/tools/china-bullet-train-network-planner/) - Compare high-speed rail corridors, stations and seat classes for trip planning. Free, no signup.
+
 ## 🗺️ Travel Guides
 
 ### Planning
