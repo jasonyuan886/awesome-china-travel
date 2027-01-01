@@ -50,6 +50,7 @@
 
 ### Planning
 - [TravelChinaGuide](https://www.travelchinaguide.com) — Comprehensive travel information
+- [Guangdong Local Travel](https://travel.guangdonglocal.com/travel-guides/) — English-language Guangzhou and Guangdong guides from a local team: Cantonese food, wholesale markets, visa-free entry and day trips
 - [China Highlights](https://www.chinahighlights.com) — Tour and travel planning
 
 ### Destinations
