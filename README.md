@@ -59,6 +59,7 @@
 - **Chengdu** — Pandas, Sichuan cuisine
 - **Guilin** — Karst mountains, Li River
 - **Zhangjiajie** — Avatar mountains
+- [Shenzhen Trip Guide](https://shenzhentripguide.com/) — Free English guide to Shenzhen for international visitors: Hong Kong border crossings, visa rules, WeChat/Alipay setup, eSIMs, metro and neighborhoods.
 
 ## 🏨 Accommodation
 
