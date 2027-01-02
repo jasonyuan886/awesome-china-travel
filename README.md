@@ -43,6 +43,7 @@
 
 ### Tools
 - **[China Block Checker](https://aihubai.cn/block-checker.html)** — Check if a website works in China
+- **[NoIDeSim China eSIM](https://www.noidesim.com/esim/china)** — Travel eSIM data for China without an account or ID upload, paid in crypto
 - VPN services (research current options before traveling)
 - International roaming data as alternative
 
